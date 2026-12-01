@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <RootNamespace>AdventOfCode2025</RootNamespace>
+    <RootNamespace>AdventOfCode2026</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
