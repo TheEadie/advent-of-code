@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>AdventOfCode2025</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="**\*.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Utils\Utils.csproj"/>
+  </ItemGroup>
+
+</Project>
